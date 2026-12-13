@@ -1,0 +1,192 @@
+{
+  "dataset_file": "Original_Online_Retail_Sample.csv",
+  "records": 500,
+  "columns": [
+    "InvoiceNo",
+    "StockCode",
+    "Description",
+    "Quantity",
+    "InvoiceDate",
+    "UnitPrice",
+    "CustomerID",
+    "Country"
+  ],
+  "field_count": 8,
+  "date_min": "2010-12-01 08:26:00",
+  "date_max": "2010-12-01 11:45:00",
+  "exact_duplicate_rows": 0,
+  "negative_quantity_rows": 9,
+  "zero_quantity_rows": 0,
+  "non_positive_unit_price_rows": 0,
+  "missing_values_selected_fields": {
+    "InvoiceNo": 0,
+    "StockCode": 0,
+    "Description": 0,
+    "Quantity": 0,
+    "UnitPrice": 0,
+    "Country": 0
+  },
+  "positive_sales_lines_used_for_queries_6_to_8_and_10": 491,
+  "top_10_products_by_gross_line_value": [
+    {
+      "product": "CHILLI LIGHTS",
+      "quantity": 192.0,
+      "gross_line_value": 733.44
+    },
+    {
+      "product": "WOODEN OWLS LIGHT GARLAND ",
+      "quantity": 192.0,
+      "gross_line_value": 647.04
+    },
+    {
+      "product": "LIGHT GARLAND BUTTERFILES PINK",
+      "quantity": 192.0,
+      "gross_line_value": 647.04
+    },
+    {
+      "product": "FAIRY TALE COTTAGE NIGHTLIGHT",
+      "quantity": 432.0,
+      "gross_line_value": 626.4
+    },
+    {
+      "product": "RED TOADSTOOL LED NIGHT LIGHT",
+      "quantity": 458.0,
+      "gross_line_value": 582.9
+    },
+    {
+      "product": "VICTORIAN SEWING BOX LARGE",
+      "quantity": 32.0,
+      "gross_line_value": 350.4
+    },
+    {
+      "product": "WHITE HANGING HEART T-LIGHT HOLDER",
+      "quantity": 132.0,
+      "gross_line_value": 338.2
+    },
+    {
+      "product": "JUMBO BAG RED RETROSPOT",
+      "quantity": 200.0,
+      "gross_line_value": 330.0
+    },
+    {
+      "product": "SET/5 RED RETROSPOT LID GLASS BOWLS",
+      "quantity": 128.0,
+      "gross_line_value": 326.4
+    },
+    {
+      "product": "PAPER CHAIN KIT 50'S CHRISTMAS ",
+      "quantity": 124.0,
+      "gross_line_value": 317.8
+    }
+  ],
+  "top_10_products_by_quantity": [
+    {
+      "product": "RED TOADSTOOL LED NIGHT LIGHT",
+      "quantity": 458.0
+    },
+    {
+      "product": "FAIRY TALE COTTAGE NIGHTLIGHT",
+      "quantity": 432.0
+    },
+    {
+      "product": "DISCO BALL CHRISTMAS DECORATION",
+      "quantity": 288.0
+    },
+    {
+      "product": "JUMBO BAG RED RETROSPOT",
+      "quantity": 200.0
+    },
+    {
+      "product": "WOODEN OWLS LIGHT GARLAND ",
+      "quantity": 192.0
+    },
+    {
+      "product": "CHILLI LIGHTS",
+      "quantity": 192.0
+    },
+    {
+      "product": "PACK OF 72 RETROSPOT CAKE CASES",
+      "quantity": 192.0
+    },
+    {
+      "product": "LIGHT GARLAND BUTTERFILES PINK",
+      "quantity": 192.0
+    },
+    {
+      "product": "HAND WARMER SCOTTY DOG DESIGN",
+      "quantity": 157.0
+    },
+    {
+      "product": "HANGING HEART ZINC T-LIGHT HOLDER",
+      "quantity": 144.0
+    }
+  ],
+  "country_gross_sales": [
+    {
+      "country": "United Kingdom",
+      "gross_line_value": 15502.38,
+      "quantity": 7724.0
+    },
+    {
+      "country": "France",
+      "gross_line_value": 855.86,
+      "quantity": 449.0
+    },
+    {
+      "country": "Australia",
+      "gross_line_value": 358.25,
+      "quantity": 107.0
+    },
+    {
+      "country": "Netherlands",
+      "gross_line_value": 192.6,
+      "quantity": 97.0
+    }
+  ],
+  "distinct_invoice_count_by_country": [
+    {
+      "country": "United Kingdom",
+      "invoice_count": 39
+    },
+    {
+      "country": "Australia",
+      "invoice_count": 1
+    },
+    {
+      "country": "France",
+      "invoice_count": 1
+    },
+    {
+      "country": "Netherlands",
+      "invoice_count": 1
+    }
+  ],
+  "average_invoice_value_by_country": [
+    {
+      "country": "France",
+      "average_invoice_value": 855.86,
+      "invoice_count": 1
+    },
+    {
+      "country": "United Kingdom",
+      "average_invoice_value": 397.5,
+      "invoice_count": 39
+    },
+    {
+      "country": "Australia",
+      "average_invoice_value": 358.25,
+      "invoice_count": 1
+    },
+    {
+      "country": "Netherlands",
+      "average_invoice_value": 192.6,
+      "invoice_count": 1
+    }
+  ],
+  "notes": [
+    "Independent calculations from the supplied CSV; not MongoDB Compass execution logs.",
+    "No rows have been deleted or modified.",
+    "Negative quantities may represent returns or credit adjustments.",
+    "Gross line value is Quantity multiplied by UnitPrice; it is not profit or net cash collected."
+  ]
+}
